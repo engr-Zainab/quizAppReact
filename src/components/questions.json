@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "question": "Which hook is used to manage state in a React functional component?",
+    "options": ["useEffect", "useState", "useContext", "useMemo"],
+    "answer": "useState"
+  },
+  {
+    "id": 2,
+    "question": "Which company developed React?",
+    "options": ["Google", "Microsoft", "Facebook", "Amazon"],
+    "answer": "Facebook"
+  },
+  {
+    "id": 3,
+    "question": "Which method converts a JavaScript object into a JSON string?",
+    "options": [
+      "JSON.parse()",
+      "JSON.stringify()",
+      "JSON.convert()",
+      "JSON.object()"
+    ],
+    "answer": "JSON.stringify()"
+  },
+  {
+    "id": 4,
+    "question": "What does CSS stand for?",
+    "options": [
+      "Creative Style Sheets",
+      "Computer Style Sheets",
+      "Cascading Style Sheets",
+      "Colorful Style Sheets"
+    ],
+    "answer": "Cascading Style Sheets"
+  },
+  {
+    "id": 5,
+    "question": "Which HTML element is used to create a hyperlink?",
+    "options": ["<link>", "<a>", "<href>", "<url>"],
+    "answer": "<a>"
+  },
+  {
+    "id": 6,
+    "question": "Which JavaScript array method is used to create a new array with transformed elements?",
+    "options": ["filter()", "map()", "forEach()", "reduce()"],
+    "answer": "map()"
+  },
+  {
+    "id": 7,
+    "question": "Which hook is commonly used for fetching data after a component mounts?",
+    "options": ["useMemo", "useState", "useEffect", "useRef"],
+    "answer": "useEffect"
+  },
+  {
+    "id": 8,
+    "question": "Which symbol is used for JSX expressions?",
+    "options": ["()", "[]", "{}", "<>"],
+    "answer": "{}"
+  },
+  {
+    "id": 9,
+    "question": "What is the default port for a Vite development server?",
+    "options": ["3000", "8080", "4173", "5173"],
+    "answer": "5173"
+  },
+  {
+    "id": 10,
+    "question": "Which hook is used to access a React Context?",
+    "options": ["useReducer", "useRef", "useContext", "useMemo"],
+    "answer": "useContext"
+  }
+]
