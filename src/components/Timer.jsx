@@ -1,8 +1,13 @@
 import React, { useEffect, useState } from "react";
+import { useDispatch } from "react-redux";
+import { finishQuiz } from "../features/quiz/quizSlice";
+import questions from "../data/questions.json";
 
-const Timer = ({ setIsOver }) => {
+const Timer = () => {
   const [leftTime, setLeftTime] = useState(60);
   const [displayTime, setDisplayTime] = useState(0);
+
+  const dispatch = useDispatch();
 
   useEffect(() => {
     let intervalId = setInterval(() => {
@@ -21,7 +26,7 @@ const Timer = ({ setIsOver }) => {
 
   useEffect(() => {
     if (leftTime === 0) {
-      setIsOver(true);
+      dispatch(finishQuiz(questions.length));
     }
     let formattedTime = `${Math.floor(leftTime / 60)
       .toString()

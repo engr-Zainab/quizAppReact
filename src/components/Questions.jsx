@@ -1,24 +1,30 @@
-import React, { useState } from "react";
-import questions from "./questions.json";
+import questions from "../data/questions.json";
+import { useDispatch, useSelector } from "react-redux";
+import {
+  finishQuiz,
+  incrementScore,
+  nextQuestion,
+} from "../features/quiz/quizSlice";
 
-const Questions = ({ setIsOver, setScore }) => {
-  const [currentIndex, setCurrentIndex] = useState(0);
+const Questions = () => {
+  const currentIndex = useSelector((state) => state.quiz.currentQuestion);
+  // const score = useSelector((state) => state.quiz.score);
+  const dispatch = useDispatch();
 
   const handleOptionClick = (selectedOption) => {
     if (selectedOption === questions[currentIndex].answer) {
-      setScore((prev) => prev + 1);
+      dispatch(incrementScore());
     }
-
     if (currentIndex < questions.length - 1) {
-      setCurrentIndex((prev) => prev + 1);
+      dispatch(nextQuestion());
     } else {
-      setIsOver(true);
+      dispatch(finishQuiz(questions.length));
     }
   };
 
   return (
-    <div className="mt-5 mb-10 ">
-      <h2 className="pb-5">{questions[currentIndex].question}</h2>
+    <div className="mt-3 mb-10 ">
+      <h2 className="p-5">{questions[currentIndex].question}</h2>
 
       <div className="flex flex-col gap-3 justify-center place-items-center">
         {questions[currentIndex].options.map((option, index) => {
